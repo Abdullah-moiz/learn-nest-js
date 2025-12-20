@@ -33,4 +33,15 @@ Later on when you have grip on each command know how things are wired up  a sing
 nest g resource users
 ```
 
+# Module
+Module File is Basically use to wire up , It takes an object with four main properties that act as the glue i.e controller ,  providers , imports and exports
+
+# Controller 
+@Controller('users') where users can be whatever in our case i am in users controller and basically @ in nest js is used to define a decorator
+
+@GET, @POST , @PUT , @DELETE , @Param("id")
+
+
+
+
 
